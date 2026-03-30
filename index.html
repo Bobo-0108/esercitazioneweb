@@ -17,7 +17,7 @@
   </head>
   <body>
     <header id="site-header">
-      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <nav class="navbar navbar-expand-lg bg-primary">
         <div class="container">
           <a class="navbar-brand" href="#">Il Mio Sito</a>
 
@@ -61,20 +61,29 @@
             alt="sfondo"
           />
           <div
-            class="position-absolute top-50 start-50 translate-middle text-white text-center"
+            class="position-absolute top-50 start-50 translate-middle text-center py-5" style="/* From https://css.glass */
+background: rgba(255, 255, 255, 0.27);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(3.8px);
+-webkit-backdrop-filter: blur(3.8px);
+border: 1px solid rgba(255, 255, 255, 0.23);"
           >
+       
+          
             <h1>Titolo</h1>
             <p>
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore
               blanditiis voluptates eligendi. Hic unde officiis facere eius
               doloremque consequuntur possimus.
             </p>
-            <a href="">Clicca qui</a>
+            <a href="" class="btn btn-primary text-white">Clicca qui</a>
+        
           </div>
         </div>
       </section>
 
-      <section id="servizi" class="py-5 w-100">
+      <section id="servizi" class="py-5 w-100 bg-secondary ">
         <div class="container">
           <div class="content py-5">
             <div
@@ -86,7 +95,7 @@
                   Lorem, ipsum dolor sit amet consectetur adipisicing elit.
                   Molestiae voluptatem laborum dicta, perspiciatis quo numquam.
                 </p>
-                <a href="#servizi">Clicca qui</a>
+                <a href="#servizi" class="btn btn-primary text-white">Clicca qui</a>
               </div>
               <div class="col-12 col-lg-6">
                 <div

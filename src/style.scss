@@ -1,11 +1,19 @@
 // Configuration
 @import "bootstrap/scss/functions";
 
+$text: #0c131c;
+$background: #f3f6fb;
+$primary: #3c78c9;
+$secondary: #d2fdff;
+$accent: #5794e7;
+
 @import "bootstrap/scss/variables";
 @import "bootstrap/scss/variables-dark";
 @import "bootstrap/scss/maps";
 @import "bootstrap/scss/mixins";
 @import "bootstrap/scss/utilities";
+
+
 
 // Layout & components
 @import "bootstrap/scss/root";
